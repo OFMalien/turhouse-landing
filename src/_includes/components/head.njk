@@ -49,6 +49,8 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500&family=Manrope:wght@400;500;600;700;800&display=swap" media="print" onload="this.media='all'">
 <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500&family=Manrope:wght@400;500;600;700;800&display=swap"></noscript>
 <link rel="stylesheet" href="{{ '/assets/css/main.css' | url }}?v={{ assetVersion }}">
-<script>document.documentElement.classList.add('js');</script>
+{#- Новорічний скин: клас .holiday вмикає сніжок і гірлянду (holiday.css). Увімкнений постійно,
+    навесні вимикається вручну (Макс 07.12.2026): видалити 'holiday' звідси та @import у main.css #}
+<script>document.documentElement.classList.add('js');document.documentElement.classList.add('holiday');</script>
 {% include "components/json-ld.njk" %}
 {% include "components/analytics.njk" %}
